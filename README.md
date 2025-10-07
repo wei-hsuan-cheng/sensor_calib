@@ -39,6 +39,10 @@
 - Offline calibration:
   - `cd ~/sup_tms/tmr_ws/src/sensor_calib/sensor_calib && python3 hand_eye_calib_offline.py`
 
+**Using your own arm and sensors**
+
+- Make sure the sensor topic name and robot feedback/command API is properly initiated for your own hardwares. 
+
 **Notes**
 
 - Always source the workspace in each new terminal before running scripts.
